@@ -10,7 +10,8 @@ Ressources pour les tutés du tutorat d'anglais (EPF) : préparation au TOEIC Li
   - `Piege_0_Present_perfect`, `Piege_1_Prepositions`, `Piege_2_Modaux`, `Piege_3_Conditionnels`, `Piege_4_Passif`, `Piege_5_Mots_de_liaison` ;
   - chaque dossier : fiche de cours, séries d'exercices, TOEIC Parties 6 et 7, mini-test, corrigé, audio MP3 avec questions, schéma, lexique.
 - `4_Annexes_et_vocabulaire/` : annexes de vocabulaire (A à F) et exercices de vocabulaire (textes à trous, QCM) avec corrigé.
-- `5_Tests_par_partie/` : tests chronométrés par partie du TOEIC (Parties 1 à 7), avec audio MP3, corrigé et transcriptions.
+- `5_Tests_par_partie/` : tests par partie du TOEIC (Parties 1 à 7, longueur réelle de l'examen), avec audio MP3, corrigé et transcriptions.
+- `6_Test_complet_200q/` : test complet de 200 questions (livrets Listening et Reading, audio, feuille de réponses, corrigé et estimation du score).
 - `sources/` : fichiers de génération (voir `sources/README_sources.md`).
 
 ## Remarques

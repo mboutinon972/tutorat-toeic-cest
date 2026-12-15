@@ -13,3 +13,13 @@ R Should I book the conference room for Friday? | It's already reserved. | I boo
 R I'm sorry, I'm late. | Don't worry, we've just started. | Yes, at eight. | It's on the left. | Excuse : réponse rassurante.
 R Isn't the manager attending the seminar? | No, she's on holiday. | I attended last year. | At the Grand Hotel. | Question négative : la réponse explique.
 R How much does the new laptop cost? | About nine hundred euros. | Yes, it's new. | Last month. | How much : un prix.
+R Who's in charge of the new project? | Mr. Tanaka is. | At the main office. | It starts in May. | Who : une personne.
+R Where should I leave these boxes? | By the front door. | Yes, they're heavy. | About ten of them. | Where : un lieu.
+R Why don't we postpone the meeting? | Good idea, many people are away. | Yes, in the meeting room. | It's on Tuesday. | Why don't we : une suggestion, on l'accepte.
+R How often do you check your email? | Several times a day. | About two hundred. | On my computer. | How often : une fréquence.
+R The printer is out of paper. | I'll get some from the supply room. | It's a color printer. | Yes, on the printer. | Constat : on propose une solution.
+R Do you want to take the train or drive? | The train is faster. | Yes, I do. | It leaves at six. | Question à choix : on choisit.
+R When will the report be ready? | By the end of the week. | Next to the window. | Yes, I read it. | When : un moment.
+R You're coming to the conference, aren't you? | Yes, I've already registered. | It was in Paris. | No, it's not mine. | Tag question : réponse yes/no logique.
+R What did you think of the presentation? | It was very clear. | At two o'clock. | I gave it to Ms. Roy. | What did you think : un avis.
+R Could you tell me how to get to the station? | Go straight and turn left. | Every twenty minutes. | Yes, a return ticket. | Demande d'itinéraire.

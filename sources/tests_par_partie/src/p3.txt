@@ -30,3 +30,103 @@ S2: Good idea. I'll prepare that version just in case.
 QQ When is the deadline? | Tomorrow at noon | Tonight | Next week | This afternoon | tomorrow at noon.
 QQ What is the man waiting for? | Figures from marketing | A signature | A phone call from his boss | A new computer | the figures from the marketing department.
 QQ What does the woman suggest if the figures don't arrive? | Using last year's figures | Cancelling the proposal | Asking for more time | Hiring a consultant | use last year's figures.
+CONV Réservation d'une salle | S1=bf_emma,S2=am_adam
+S1: Hello, I'd like to reserve a meeting room for Thursday afternoon.
+S2: Certainly. How many people will attend?
+S1: About twelve. We'll also need a projector.
+S2: Room B holds fifteen and has a projector. It's available from two to five.
+S1: Perfect. Could you also arrange some coffee?
+S2: Of course. That will be an additional charge of thirty dollars.
+QQ What does the woman want to do? | Reserve a room | Cancel a meeting | Buy a projector | Order lunch | I'd like to reserve a meeting room.
+QQ Why does the man recommend Room B? | It has space and a projector | It is the cheapest | It is near the entrance | It is free all day | holds fifteen and has a projector.
+QQ What will cost thirty dollars? | The coffee | The projector | The room | Parking | additional charge of thirty dollars for coffee.
+CONV Retard de livraison | S1=am_michael,S2=bf_emma
+S1: Hi, I'm calling about my order. It was supposed to arrive on Monday.
+S2: I apologise. There was a delay at our warehouse because of the snow.
+S1: I need the chairs for an event on Saturday.
+S2: I understand. I can send them by express delivery at no extra cost.
+S1: That would be great. Will they arrive before Friday?
+S2: Yes, they will be delivered on Thursday morning.
+QQ Why is the man calling? | His order is late | He wants to cancel | He wants a refund | He lost an invoice | supposed to arrive on Monday.
+QQ What caused the delay? | Bad weather | A strike | A wrong address | A broken truck | because of the snow.
+QQ What will the company do? | Send the order by express delivery | Give a full refund | Send different chairs | Call him on Friday | express delivery at no extra cost.
+CONV Entretien d'embauche | S1=bm_george,S2=bf_emma
+S1: Thank you for coming in, Ms. Silva. I see you've worked in marketing for five years.
+S2: That's right. I managed social media campaigns for a clothing brand.
+S1: Why are you leaving your current job?
+S2: I'm looking for more responsibility, and your company is expanding abroad, which interests me.
+S1: Good. When would you be able to start?
+S2: I have to give one month's notice, so early next month.
+QQ Where is the conversation taking place? | At a job interview | At a conference | At a bank | At a store | Entretien : questions sur l'expérience et le départ.
+QQ Why does the woman want a new job? | To have more responsibility | To earn less | To move abroad immediately | To change careers | looking for more responsibility.
+QQ When could the woman start? | Early next month | Tomorrow | Next week | In three months | one month's notice, so early next month.
+CONV Problème de photocopieuse | S1=bf_emma,S2=am_adam
+S1: The photocopier on the third floor is jammed again.
+S2: I know. I called the technician yesterday, but he can't come until Friday.
+S1: I have to copy fifty handouts for tomorrow's training.
+S2: You could use the machine in the accounting office. It's much newer.
+S1: Good idea. Do I need a code?
+S2: Yes, just ask Mr. Evans. He'll give it to you.
+QQ What is the problem? | A photocopier is jammed | A computer is slow | A room is cold | A phone is broken | jammed again.
+QQ What does the man suggest? | Using another machine | Waiting until Friday | Printing at home | Cancelling the training | use the machine in the accounting office.
+QQ What should the woman do? | Ask Mr. Evans for a code | Call the technician | Buy new paper | Go to the third floor | just ask Mr. Evans.
+CONV Voyage d'affaires | S1=am_adam,S2=bf_emma
+S1: Have you booked my flight to Chicago?
+S2: Yes, you leave on Monday at seven in the morning and return on Wednesday evening.
+S1: Seven is quite early. Is there a later flight?
+S2: There is one at noon, but it costs two hundred dollars more.
+S1: Then I'll keep the early one. And the hotel?
+S2: It's near the conference center, with breakfast included.
+QQ What are the speakers discussing? | A business trip | A holiday | A new job | A conference schedule | vol et hôtel pour Chicago.
+QQ Why does the man keep the early flight? | The later one is more expensive | It is shorter | It is direct | The hotel is far | costs two hundred dollars more.
+QQ What is included at the hotel? | Breakfast | Parking | A taxi | Internet only | with breakfast included.
+CONV Nouveau logiciel | S1=bf_emma,S2=bm_lewis
+S1: Have you tried the new accounting software yet?
+S2: Only briefly. It's faster than the old one, but the menus are confusing.
+S1: There's a training video on the intranet. It takes about twenty minutes.
+S2: I'll watch it this afternoon. Is there a user manual too?
+S1: Yes, but it's two hundred pages long. The video is more useful.
+S2: Then I'll start with the video.
+QQ What does the man say about the software? | It is faster but confusing | It is slower | It is cheaper | It is too old | faster than the old one, but menus are confusing.
+QQ What does the woman recommend? | Watching a video | Reading the manual | Calling support | Buying new software | There's a training video on the intranet.
+QQ What will the man do this afternoon? | Watch the training video | Read the manual | Install the software | Attend a class | I'll watch it this afternoon.
+CONV Remboursement de frais | S1=am_michael,S2=bf_emma
+S1: I'd like to submit my expenses from last week's trip.
+S2: Please fill in this form and attach all the receipts.
+S1: I don't have the taxi receipt. The driver didn't give me one.
+S2: In that case, write a short note explaining it, and ask your manager to sign it.
+S1: How long does the refund take?
+S2: Usually about ten days, once the form is approved.
+QQ What does the man want to do? | Claim his expenses | Book a trip | Change a form | Hire a driver | submit my expenses.
+QQ What is the man's problem? | He has no taxi receipt | He lost his form | His manager is away | His trip was cancelled | I don't have the taxi receipt.
+QQ How long does the refund usually take? | About ten days | One day | Two months | One year | about ten days.
+CONV Planning d'une fête | S1=bf_emma,S2=bm_george
+S1: We need to organise the retirement party for Mr. Duncan.
+S2: How about a lunch at the Harbor Restaurant? He loves seafood.
+S1: Good choice. The budget is five hundred dollars, though. Can we afford it?
+S2: If everyone contributes ten dollars, we can.
+S1: I'll send a message to the whole team today.
+S2: And I'll order a cake from the bakery.
+QQ What are the speakers planning? | A retirement party | A business lunch | A training day | A product launch | retirement party for Mr. Duncan.
+QQ How will they pay for it? | Everyone will contribute | The company will pay | Mr. Duncan will pay | They will use a loan | everyone contributes ten dollars.
+QQ What will the man do? | Order a cake | Send a message | Book the restaurant | Collect the money | I'll order a cake from the bakery.
+CONV Panne de courant | S1=am_adam,S2=bf_emma
+S1: Did you hear? The power went out in the east wing this morning.
+S2: Yes, the electricians are working on it. They say it will take at least two hours.
+S1: My computer shut down and I lost some of my work.
+S2: You should work in the cafeteria until it's fixed. There's wireless internet there.
+S1: Good thinking. I'll take my laptop.
+S2: And remember to save your files more often.
+QQ What happened in the east wing? | The power went out | A pipe burst | There was a fire | The internet was cut | the power went out.
+QQ How long will the repair take? | At least two hours | One day | Ten minutes | A week | at least two hours.
+QQ What does the woman suggest? | Working in the cafeteria | Going home | Calling the electrician | Buying a new computer | work in the cafeteria.
+CONV Offre de formation | S1=bf_emma,S2=am_michael
+S1: Our department has been offered a course on project management.
+S2: When is it, and how long does it last?
+S1: It's in June, over three days, at the head office.
+S2: I'd like to attend, but I have a client visit on the second day.
+S1: There's also a session in September. You could choose that one instead.
+S2: Yes, please put my name down for September.
+QQ What is the conversation about? | A training course | A client visit | A new project | A job offer | course on project management.
+QQ Why can't the man attend in June? | He has a client visit | He is on holiday | He is ill | He has a meeting abroad | client visit on the second day.
+QQ What will the woman do? | Register him for September | Cancel the course | Call the client | Change the venue | put my name down for September.

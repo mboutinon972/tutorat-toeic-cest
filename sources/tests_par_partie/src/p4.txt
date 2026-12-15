@@ -13,3 +13,38 @@ N: Welcome to the Riverside Business Fair. This year's event takes place in Hall
 QQ What event is being described? | A business fair | A concert | A sports match | A job interview | Riverside Business Fair.
 QQ How much does it cost to enter? | Nothing | Ten euros | Free for students only | Twenty euros | entry is free.
 QQ What does the speaker recommend? | Taking the shuttle bus | Parking behind the hall | Arriving after two | Buying tickets online | we recommend using the shuttle bus.
+TALK Annonce à l'aéroport | N=bf_emma
+N: Attention, passengers on flight 482 to Toronto. Due to heavy fog, your departure has been delayed by approximately two hours. The new boarding time is five fifteen at gate twelve. We apologise for the inconvenience. Passengers with connecting flights should go to the transfer desk, where staff will rebook them free of charge. Meal vouchers are available at the information counter for all affected passengers.
+QQ Why has the flight been delayed? | Heavy fog | A strike | A technical fault | A late crew | Due to heavy fog.
+QQ Where should passengers with connections go? | The transfer desk | Gate twelve | The exit | The restaurant | go to the transfer desk.
+QQ What can passengers get at the information counter? | Meal vouchers | New tickets | Free flights | A hotel room | Meal vouchers are available.
+TALK Présentation d'un nouveau produit | N=am_adam
+N: Thank you for joining this launch event. Today we are proud to present our latest smartphone, which has the longest battery life in its category: up to three days on a single charge. It is also water resistant and comes in four colors. The phone will be available in stores from the first of October, at a price of six hundred dollars. Customers who order online before that date will receive a free case. Now, let me show you how it works.
+QQ What is the main purpose of the talk? | To launch a new smartphone | To announce a closure | To recruit staff | To explain a refund | present our latest smartphone.
+QQ What is special about the phone? | Its battery life | Its low price | Its size | Its camera | longest battery life.
+QQ What will customers get if they order online early? | A free case | A discount | A second phone | Free delivery | free case before that date.
+TALK Visite guidée du musée | N=bm_george
+N: Welcome to the City History Museum. My name is Laura, and I'll be your guide this morning. The tour lasts about ninety minutes, and we will start with the ancient section on the ground floor. Please note that photography is not permitted in the exhibition rooms, but you may take pictures in the garden. Bags must be left in the lockers near the entrance. If you have any questions, please don't hesitate to ask. Let's begin.
+QQ Who is the speaker? | A museum guide | A security guard | A teacher | A ticket seller | I'll be your guide.
+QQ What are visitors NOT allowed to do in the exhibition rooms? | Take photographs | Ask questions | Walk around | Talk | photography is not permitted.
+QQ Where should visitors leave their bags? | In the lockers | In the garden | At the ticket desk | In the ancient section | lockers near the entrance.
+TALK Rapport météo et trafic | N=af_heart
+N: Good morning, this is the traffic and weather report. Expect heavy rain across the region this morning, which is causing delays on Highway 9. An accident near exit 14 has closed one lane, so drivers should allow an extra thirty minutes. Public transport is running normally, and we recommend taking the train if possible. The rain should stop by noon, and the afternoon will be sunny with temperatures around twenty degrees.
+QQ What is causing delays on Highway 9? | Heavy rain | Road works | A festival | A broken bridge | heavy rain and an accident.
+QQ What do listeners recommend? | Taking the train | Staying home | Driving faster | Using exit 14 | we recommend taking the train.
+QQ What will the weather be like this afternoon? | Sunny | Rainy | Snowy | Windy | the afternoon will be sunny.
+TALK Message d'un répondeur de magasin | N=am_michael
+N: Thank you for calling Green Garden Center. Our opening hours are Monday to Saturday, eight to six, and Sunday ten to four. This week only, all plants are twenty percent off. If you want to order a delivery, press one. To speak to the garden advice team, press two. For all other questions, please stay on the line, and one of our staff will be with you shortly. Thank you for your patience.
+QQ What type of business is Green Garden Center? | A plant store | A restaurant | A bank | A hotel | all plants are twenty percent off.
+QQ What happens if the caller presses two? | They reach the garden advice team | They order a delivery | They hear the hours | They leave a message | press two for the advice team.
+QQ What is offered this week? | A discount on plants | Free delivery | A free tool | Extended hours | twenty percent off.
+TALK Discours de départ à la retraite | N=bm_lewis
+N: Ladies and gentlemen, tonight we celebrate Mrs. Harper, who is retiring after thirty years with our company. She started as a receptionist and became head of customer service in 2005. Under her leadership, customer satisfaction increased by forty percent. She also trained more than two hundred new employees. On behalf of everyone, I would like to thank her and present this gift. Mrs. Harper, we will miss you.
+QQ What is the occasion? | A retirement | A promotion | A product launch | A new hire | retiring after thirty years.
+QQ What did Mrs. Harper do in 2005? | She became head of customer service | She joined the company | She opened a branch | She won a prize | became head of customer service in 2005.
+QQ What will the speaker do next? | Give her a gift | Introduce a new manager | Show a video | Serve dinner | present this gift.
+TALK Annonce de travaux dans l'immeuble | N=bf_emma
+N: This is a notice for all residents of Oak Tower. Starting next Monday, the elevators will be repaired, one at a time, over a period of two weeks. During this time, the main elevator will remain in service, but expect longer waiting times in the morning. Residents on the upper floors are advised to use the stairs when possible. The work will take place between nine and four only, so evenings will not be affected. We thank you for your understanding.
+QQ Who is the notice for? | The residents of a building | Visitors to a hotel | Office workers only | Delivery staff | residents of Oak Tower.
+QQ What is being repaired? | The elevators | The stairs | The roof | The windows | the elevators will be repaired.
+QQ When will the work take place? | Between nine and four | In the evenings | At weekends | All night | between nine and four only.
