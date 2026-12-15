@@ -1,0 +1,71 @@
+EX Opposition et concession | Choisissez le bon connecteur.
+QQ ------ the bad weather, the flight left on time. | Despite | Although | However | Because | despite + nom.
+QQ ------ it was raining, we went out. | Although | Despite | However | Therefore | although + sujet + verbe.
+QQ Sales fell. ------ , profits rose. | However | Although | Despite | Because | however, adverbe, avec virgule.
+QQ She works part-time, ------ her sister works full-time. | whereas | despite | because | so | whereas = alors que (contraste).
+QQ ------ his experience, he failed the interview. | In spite of | Although | However | Even | in spite of + nom.
+QQ The offer was tempting; ------ , we refused it. | nevertheless | because | so that | while | nevertheless = néanmoins.
+QQ ------ the price is high, the quality is excellent. | While | Despite | In spite | Because of | while = bien que (en début de phrase).
+QQ I like the design. ------ , it is too expensive. | On the other hand | Because | As soon as | Until | on the other hand = en revanche.
+QQ The project is late ------ the team worked hard. | even though | despite | in spite of | because of | even though + proposition.
+QQ ------ having a degree, he couldn't find a job. | Despite | Although | However | Whereas | despite + -ing.
+EX Cause et conséquence | Choisissez le bon connecteur.
+QQ The flight was cancelled ------ the storm. | because of | because | so | as a result | because of + nom.
+QQ The flight was cancelled ------ there was a storm. | because | because of | despite | due | because + proposition.
+QQ We missed the deadline; ------ , the client cancelled. | as a result | because | since | although | as a result = résultat.
+QQ The shop was closed, ------ we went home. | so | because | despite | since then | so = alors (conséquence).
+QQ ------ the costs rose, we raised our prices. | As | Despite | Although | Therefore | as = comme (cause).
+QQ He left early ------ he could catch the train. | so that | because of | although | however | so that = afin que.
+QQ ------ to the strike, trains are late. | Due | Because | Despite | While | due to + nom.
+QQ The team worked hard; ------ , the project was a success. | therefore | although | because of | whereas | therefore = par conséquent.
+QQ ------ the manager is absent, the meeting is cancelled. | Since | Despite | However | Until | since = puisque (cause).
+QQ The results were excellent, ------ the director was delighted. | and so | because | despite | although | and so = et donc.
+EX Temps, addition et ordre | Choisissez le bon connecteur.
+QQ Call me ------ you arrive. | as soon as | during | despite | whereas | as soon as + présent.
+QQ Please wait here ------ the manager arrives. | until | during | since | by | until + présent.
+QQ ------ the tests are completed, we will launch the product. | Once | While | Despite | Although | once = une fois que.
+QQ The software is fast; ------ , it is easy to use. | moreover | although | whereas | unless | moreover = de plus.
+QQ ------ I was reading the report, the phone rang. | While | During | Despite | Until | while + sujet + verbe.
+QQ Prices are low. ------ , delivery is free. | In addition | Although | Because | Unless | in addition = en plus.
+QQ First, we analyse the data; ------ , we write the report. | then | although | despite | because | then = ensuite.
+QQ ------ , I would like to thank everyone. | Finally | Whereas | Despite | While | finally = pour finir.
+QQ She is clever; ------ , she works hard. | besides | although | until | whereas | besides = d'ailleurs, de plus.
+QQ We had lunch ------ the meeting finished. | after | during | despite | whereas | after + sujet + verbe.
+TEXT Courriel : retard de projet | P6
+**To:** Project team   **Subject:** Project update
+
+(1) ------ the delay, the project is going well. The software is ready; (2) ------ , the manual still needs to be written. We cannot launch (3) ------ the tests are completed. (4) ------ the supplier was late, we have changed the schedule.
+QQ Blank (1) | Despite | Although | However | Because | Despite + nom (the delay).
+QQ Blank (2) | however | although | despite | since | however = cependant.
+QQ Blank (3) | until | during | despite | whereas | until = avant que.
+QQ Blank (4) | As | Despite | In spite of | However | As + proposition : cause.
+TEXT Lettre : réponse à une réclamation | P7
+**Reply to your complaint**
+
+Dear Ms. Lopez, thank you for your letter. Although we deliver most orders within three days, yours was late because of a computer error. As a result, your order arrived five days late. We apologise. In addition, we will refund your delivery costs. Moreover, you will receive a 10 % discount on your next order. However, we cannot refund the price of the goods, since you have kept them. If you have any further question, please call us.
+QQ Why was the order late? | There was a computer error | The weather was bad | The post office was closed | The goods were lost | because of a computer error.
+QQ How late was the order? | Five days | Three days | Ten days | One week | arrived five days late.
+QQ What will the company refund? | The delivery costs | The price of the goods | Nothing | The whole order | refund your delivery costs.
+QQ What else will Ms. Lopez receive? | A 10 % discount on her next order | A free product | A new order | A gift card | a 10 % discount.
+QQ Why will the goods not be refunded? | She has kept them | They were damaged | The price is too high | The deadline is over | since you have kept them.
+EX Mini-test : connecteurs (20 questions) | Chronométrez-vous : 12 minutes.
+QQ ------ the rain, the match took place. | Despite | Although | However | Because | despite + nom.
+QQ ------ she was tired, she finished the report. | Although | Despite | However | Because of | although + sujet + verbe.
+QQ The prices rose; ------ , sales fell. | as a result | although | despite | whereas | résultat.
+QQ I stayed home ------ I was ill. | because | because of | despite | so | because + proposition.
+QQ The meeting was postponed ------ the speaker's delay. | due to | because | although | so that | due to + nom.
+QQ He is hard-working ------ his brother is lazy. | whereas | despite | because | so | contraste.
+QQ We left early ------ we could avoid the traffic. | so that | because of | despite | however | so that = afin que.
+QQ The service is slow. ------ , the staff are friendly. | On the other hand | Because | As soon as | Until | en revanche.
+QQ ------ you finish, send me the file. | As soon as | During | Despite | Although | dès que.
+QQ I'll wait ------ you are ready. | until | during | despite | whereas | jusqu'à ce que.
+QQ The product is cheap and, ------ , very reliable. | moreover | although | whereas | because of | de plus.
+QQ ------ the meeting, the phone rang twice. | During | While | Although | Until | during + nom.
+QQ The train was late, ------ I missed the meeting. | so | because | despite | although | so = donc.
+QQ ------ it was expensive, I bought it. | Even though | Despite | In spite of | Because of | even though + proposition.
+QQ First we plan; ------ we act. | then | despite | although | because | ensuite.
+QQ The project failed ------ lack of funds. | due to | because | although | so | due to + nom.
+QQ ------ having little experience, she got the job. | Despite | Although | However | Because | despite + -ing.
+QQ He was late; ------ , the meeting began without him. | therefore | although | despite | whereas | par conséquent.
+QQ Sales are rising, ------ the economy is weak. | even though | despite | in spite of | because of | proposition : even though.
+QQ ------ I'm busy, I will call you tomorrow. | Although | Despite | However | So | although + proposition.

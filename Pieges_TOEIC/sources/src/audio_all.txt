@@ -1,0 +1,103 @@
+#KEY prepositions
+AUDIO Organiser la conférence commerciale | S1=bf_emma,S2=am_adam | 0.95
+S1: Hi Paul, it's Maria. I'm calling about the sales conference. It takes place on Thursday the fourteenth of March, at the Grand Hotel, in Brussels.
+S2: Great. What time does it start?
+S1: Registration opens at eight, and the first talk begins at nine. The day lasts until five in the afternoon, with lunch between twelve and one.
+S2: And what about the report? Do I have to send it before the conference?
+S1: Yes, please send it by Monday, and reply to my email within two days to confirm.
+S2: No problem. I'm responsible for the figures, so I will finish them during the weekend. Are you interested in the workshop on pricing?
+S1: Yes, I am. It's on the second floor, in room two hundred and four, at ten thirty. I'm looking forward to seeing you there.
+S2: Me too. I'll arrive in Brussels on Wednesday evening, so I can wait for you at the hotel reception.
+S1: Perfect. I depend on you for the slides, so please don't forget them. Thanks, Paul.
+S2: Don't worry. See you on Thursday.
+S2: By the way, what about the dinner? Is it on Thursday evening, or on Friday?
+S1: It's on Thursday, at eight o'clock, at a restaurant near the station. Everybody is invited, and we will wait for the speakers at the entrance.
+S2: Good. I'm a bit afraid of speaking in public, but I'm good at explaining figures, so it should be fine.
+S1: Don't worry, you will be great. And please ask for a microphone before your talk, because the room is very big.
+S2: I will. I'll also bring a copy of the report for the director, in case he asks for it.
+QQ On which day is the conference? | Thursday | Monday | Wednesday | Friday | on Thursday the fourteenth of March.
+QQ Where does the conference take place? | At the Grand Hotel, in Brussels | In Paris | At the airport | In room 204 only | at the Grand Hotel, in Brussels.
+QQ Until what time does the day last? | Five in the afternoon | Nine in the morning | Twelve | Ten thirty | lasts until five.
+QQ When must Paul send the report? | By Monday | In two days | On Thursday | During the conference | send it by Monday.
+QQ Where is the workshop on pricing? | On the second floor, in room 204 | At the reception | On the first floor | At the airport | on the second floor, room 204.
+QQ When will Paul arrive in Brussels? | On Wednesday evening | On Monday | On Thursday morning | In two days | on Wednesday evening.
+#KEY modaux
+AUDIO Consignes de sécurité sur le chantier | N=bm_lewis | 0.95
+N: Good morning, everyone. Before we start, a few important rules.
+N: All staff must wear a helmet on the site, and visitors have to sign in at the gate. You mustn't use your phone near the machines. It is strictly forbidden.
+N: You don't have to wear gloves in the office, but you should wear them in the workshop. If you can't find the exit, ask a colleague. You could also follow the green signs on the walls.
+N: Yesterday, three people had to leave early because the alarm rang. It might happen again this week, so please stay calm and follow the instructions.
+N: The manager may change the schedule on Friday, and the new employees ought to arrive ten minutes earlier on their first day.
+N: You needn't bring lunch, because the canteen is open every day. Finally, if you are ill, you must call before eight o'clock. Could you all sign the sheet at the end of the meeting? Thank you very much.
+N: A few more points about the site. Visitors may not enter the warehouse without a guide, and children cannot come under any circumstances.
+N: If you see a problem with a machine, you should tell your supervisor immediately. You must not try to repair it yourself, because it could be dangerous.
+N: Some of you might think that these rules are too strict, but they are there for your safety. We have had no accident this year, and we would like to keep it that way.
+N: Also, you can park in the north car park, but you can't leave your car in front of the fire exit. The security team may remove it without warning.
+QQ What must all staff wear on the site? | A helmet | Gloves | A badge only | Boots only | must wear a helmet.
+QQ What mustn't people do near the machines? | Use their phone | Eat | Talk | Wear gloves | You mustn't use your phone.
+QQ Do employees have to wear gloves in the office? | No, only in the workshop | Yes, always | No, never | Yes, but only visitors | don't have to in the office, should in the workshop.
+QQ Why did three people have to leave early yesterday? | The alarm rang | They were ill | The site was closed | A visitor arrived | the alarm rang.
+QQ What ought new employees to do on their first day? | Arrive ten minutes earlier | Bring lunch | Call before eight | Sign in at the gate | ought to arrive ten minutes earlier.
+QQ What must you do if you are ill? | Call before eight o'clock | Come to work | Send an email on Friday | Ask a colleague | must call before eight.
+#KEY conditionnels
+AUDIO Choisir un nouveau fournisseur | S1=bf_emma,S2=am_michael | 0.95
+S1: Have you read the offer from the new supplier?
+S2: Yes. If we sign the contract this week, they will give us a ten percent discount.
+S1: That's good. But if we had chosen them last year, we would have saved a lot of money.
+S2: True. If I were you, I would ask for a longer guarantee. Unless they accept, we shouldn't sign.
+S1: I agree. Provided that the delivery is free, I'll accept the price. Otherwise, I would look for another company.
+S2: I wish we had more time. If only the deadline were next month!
+S1: If the board approves the budget tomorrow, we can decide on Friday. In case they refuse, I'll call our old supplier.
+S2: Good idea. If they hadn't raised their prices, we wouldn't be looking for a new one now.
+S1: Exactly. Let's meet again on Thursday to make the final decision.
+S2: By the way, if the supplier offered free training, would your team be interested?
+S1: Definitely. If the staff were better trained, we would make fewer mistakes, and we wouldn't need so many repairs.
+S2: Then I'll ask them. Suppose they say yes, we could start next month, as long as the schedule allows it.
+S1: Fine. If they said no, we would have to organise the training ourselves, and that would cost more.
+S2: True. Unless we find a cheaper way, we will stay with the plan.
+QQ What discount will the new supplier give if they sign this week? | Ten percent | Twenty percent | Five percent | No discount | a ten percent discount.
+QQ What would they have done if they had chosen the supplier last year? | Saved a lot of money | Lost the contract | Hired more staff | Changed the guarantee | would have saved a lot of money.
+QQ What would the second speaker ask for? | A longer guarantee | A lower price | Free training | A new contract | I would ask for a longer guarantee.
+QQ On what condition will the first speaker accept the price? | If the delivery is free | If the discount is twenty percent | If the board refuses | If the deadline changes | provided that the delivery is free.
+QQ When can they decide if the board approves the budget? | On Friday | On Thursday | Tomorrow | Next month | we can decide on Friday.
+QQ Why are they looking for a new supplier? | The old one raised its prices | The old one closed | The old one was late | The board asked | they had raised their prices.
+#KEY passif
+AUDIO Annonce : le nouveau bâtiment | N=af_heart | 0.95
+N: Good afternoon, everyone. Here is an update on our new office.
+N: The building was bought last year, and it is being renovated at the moment. The walls have been painted, and the new furniture will be delivered next Monday.
+N: The computers were installed by the IT team last week, but the printers haven't been connected yet.
+N: Staff will be informed by email about their desks. The old office will be closed on the thirtieth of June, and the keys must be returned to reception.
+N: It is expected that everyone will move by the fifteenth of July. A welcome party will be organised in the new canteen, and all employees are invited.
+N: The final plan has been approved by the board. If you have any questions, they will be answered on Friday. Thank you for your attention.
+N: Some more details. The parking spaces will be marked next week, and a bicycle shelter is going to be built behind the main entrance.
+N: The meeting rooms have been equipped with new screens, and the kitchen is being cleaned today. The coffee machines will be installed on Tuesday.
+N: Finally, a few reminders. Boxes must be labelled clearly, and all old documents should be sent to the archive. Large items will be collected by the moving company on the twenty-ninth of June.
+QQ When was the building bought? | Last year | Last week | Next Monday | On the thirtieth of June | was bought last year.
+QQ What has already been done to the walls? | They have been painted | They are being built | They will be painted | They were sold | have been painted.
+QQ When will the furniture be delivered? | Next Monday | Last week | On Friday | On the fifteenth of July | will be delivered next Monday.
+QQ What hasn't been connected yet? | The printers | The computers | The phones | The canteen | the printers haven't been connected.
+QQ By when is everyone expected to move? | The fifteenth of July | The thirtieth of June | Next Monday | Friday | expected by the fifteenth of July.
+QQ Where will the welcome party be organised? | In the new canteen | In the old office | At reception | At a hotel | in the new canteen.
+#KEY connecteurs
+AUDIO Bilan du lancement produit | S1=bf_emma,S2=am_adam | 0.95
+S1: How was the product launch?
+S2: Although we had some problems, it went well. Despite the bad weather, many people came.
+S1: Why were there problems?
+S2: Because the supplier was late, the posters arrived after the event started. As a result, we had to use screens instead.
+S1: I see. Sales were low last month; however, this week we sold three hundred units.
+S2: That's great. Moreover, online orders have doubled, whereas shop sales are the same.
+S1: Once the new advertising starts, we expect more. Until then, we should keep costs low.
+S2: Agreed. First we analyse the results, then we write a report, and finally we meet the director.
+S1: Besides, we must thank the team, since they worked all weekend.
+S2: Yes. As soon as I finish the report, I'll send it to you.
+S1: What about the feedback from the customers?
+S2: It was mostly positive. Although some people said the price was high, they liked the design. Besides, the delivery was quick, so most of them are likely to buy again.
+S1: Good. However, two customers complained because the instructions were unclear.
+S2: Yes. As a result, we are rewriting the manual. Meanwhile, we offer a free helpline, so nobody has to wait.
+S1: That's a good solution. Therefore, I think we can plan the second launch in the spring.
+QQ What was the problem with the supplier? | It was late | It was too expensive | It cancelled | It sent the wrong posters | the supplier was late.
+QQ What did the team use instead of posters? | Screens | Flyers | Emails | Radio | had to use screens instead.
+QQ How many units were sold this week? | Three hundred | Thirty | Two hundred | Three thousand | sold three hundred units.
+QQ What has doubled? | Online orders | Shop sales | Costs | Prices | online orders have doubled.
+QQ What should they do until the new advertising starts? | Keep costs low | Spend more | Hire staff | Stop selling | Until then, keep costs low.
+QQ Why must they thank the team? | They worked all weekend | They sold more | They found a supplier | They wrote the report | since they worked all weekend.

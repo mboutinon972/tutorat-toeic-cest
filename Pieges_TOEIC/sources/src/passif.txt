@@ -1,0 +1,71 @@
+EX Former le passif (tous les temps) | Choisissez la bonne forme.
+QQ The report ------ every Monday. (présent) | is written | writes | is writing | has write | présent : am / is / are + participe passé.
+QQ The contract ------ yesterday. (prétérit) | was signed | is signed | signed | has sign | prétérit : was / were + participe.
+QQ The invoices ------ already ------ . (present perfect) | have been sent | have sent | are sent | were been sent | present perfect : have / has been + participe.
+QQ The new office ------ next month. (futur) | will be opened | will open | is opened | opens | futur : will be + participe.
+QQ The problem ------ at the moment. (en cours) | is being solved | is solved | is solving | has solved | présent continu passif : is being + participe.
+QQ The goods ------ by the time we arrived. | had been delivered | have been delivered | were deliver | had delivered | past perfect passif : had been + participe.
+QQ The meeting ------ be postponed. | must | must to | musts | must to be | modal + be + participe : must be postponed.
+QQ Passengers ------ to arrive early. | are asked | ask | are asking | is asked | passif présent.
+QQ Hundreds of cars ------ every day in this factory. | are produced | produce | are producing | is produced | sujet pluriel : are produced.
+QQ The software ------ updated last week. | was | has | is | were | was updated.
+EX Actif ou passif ? by + agent | Choisissez la bonne forme.
+QQ The manager ------ the new policy yesterday. | announced | was announced | has been announced by | announces | sujet actif (the manager) : announced.
+QQ The new policy ------ yesterday. | was announced | announced | announces | has announce | sujet = la politique : passif.
+QQ The letter was written ------ the director. | by | from | with | of | by + agent.
+QQ The box was filled ------ documents. | with | by | of | in | filled with + matière.
+QQ The company ------ by a Swiss group last year. | was bought | bought | has bought | buys | sujet = la société (achetée).
+QQ Several employees ------ because of the merger. | were dismissed | dismissed | have dismiss | were dismiss | dismissed passif.
+QQ Nobody ------ about the change. | was told | told | was telling | has told | Nobody was told = personne n'a été informé.
+QQ This product ------ in France. | is made | makes | is making | has made | made in France.
+QQ The conference ------ every year by the HR team. | is organised | organises | is organising | organised | passif présent.
+QQ Our offices ------ cleaned every evening. | are | have | do | were being | are cleaned : passif présent.
+EX have / get something done et passif impersonnel | Choisissez la bonne forme.
+QQ We ------ our offices repainted last month. | had | made | did | were | have something done.
+QQ I need to ------ my laptop repaired. | have | make | do | let | have + objet + participe.
+QQ She ------ her car serviced every year. | gets | makes | does | puts | get + objet + participe.
+QQ He ------ to be the best candidate. | is said | says | is saying | has said | is said to be : on dit qu'il est.
+QQ The company ------ to open ten new stores. | is expected | expects | is expecting | has expect | is expected to + base.
+QQ It ------ that the prices will rise. | is reported | reports | has report | is reporting | It is reported that…
+QQ The manager had the report ------ . | checked | check | checking | to check | have + objet + participe passé.
+QQ They are believed ------ the leaders in the market. | to be | being | be | are | is believed to be.
+QQ You must have the documents ------ before Friday. | signed | sign | signing | to sign | have + objet + participe.
+QQ The project ------ to be completed by June. | is supposed | supposes | is supposing | has suppose | is supposed to be.
+TEXT Courriel : rénovation des locaux | P6
+**To:** All staff   **Subject:** Renovation
+
+Our offices (1) ------ renovated next month. The work (2) ------ by an external company, and the meeting rooms (3) ------ first. During this period, our servers (4) ------ moved to another building.
+QQ Blank (1) | will be | will | are | were | will be renovated.
+QQ Blank (2) | will be done | will do | is doing | has do | will be done.
+QQ Blank (3) | will be painted | will paint | are painting | painted | will be painted.
+QQ Blank (4) | will be | would | are been | have | will be moved.
+TEXT Article : un nouveau logiciel | P7
+**New software introduced**
+
+A new system was installed last week by the IT department. All files have been transferred, and employees are being trained this week. The old system will not be used after 31 March, and all old accounts will be deleted. It is expected that the change will save about 20 hours a month. The software was developed by a small firm in Poland.
+QQ When was the system installed? | Last week | Next week | On 31 March | Last month | was installed last week.
+QQ What is happening this week? | Employees are being trained | Accounts are being deleted | The system is being developed | The files are being transferred | are being trained.
+QQ What will happen to old accounts? | They will be deleted | They will be moved | They will be sold | They will be renamed | will be deleted.
+QQ How much time is the change expected to save? | About 20 hours a month | 31 hours | 20 minutes a day | One hour a week | about 20 hours a month.
+QQ Who developed the software? | A small firm in Poland | The IT department | A French company | The employees | was developed by a small firm.
+EX Mini-test : passif (20 questions) | Chronométrez-vous : 12 minutes.
+QQ The reports ------ by the finance team every month. | are prepared | prepare | are preparing | has prepared | passif présent.
+QQ The building ------ in 1998. | was built | built | is built | has built | prétérit passif.
+QQ New staff ------ next week. | will be hired | will hire | are hiring | hired | futur passif.
+QQ The invoice ------ already ------ . | has been paid | has paid | is paid | was been paid | present perfect passif.
+QQ The room ------ at the moment. | is being cleaned | is cleaned | cleans | has cleaned | présent continu passif.
+QQ The meeting ------ because of the strike. | was cancelled | cancelled | has cancel | is cancel | was cancelled.
+QQ English ------ all over the world. | is spoken | speaks | is speaking | has spoken | is spoken.
+QQ The document must ------ before Friday. | be signed | sign | to sign | signed | must be + participe.
+QQ A new factory ------ by the company last year. | was opened | opened | has opened | opens | was opened.
+QQ The goods ------ to the customer yesterday. | were delivered | delivered | have delivered | are delivering | were delivered.
+QQ I ------ my hair cut every month. | have | make | do | take | have something done.
+QQ She ------ to be the most talented manager. | is said | says | is saying | said | is said to be.
+QQ By the time we arrived, the meeting ------ . | had been cancelled | had cancelled | has been cancelled | was cancel | past perfect passif.
+QQ The problem ------ yet. | hasn't been solved | hasn't solved | isn't solving | wasn't solve | present perfect négatif passif.
+QQ The staff ------ about the changes next week. | will be informed | will inform | are informing | informed | futur passif.
+QQ The letter ------ by the CEO himself. | was signed | signed | has sign | is sign | was signed by.
+QQ Cars ------ in this factory since 1960. | have been produced | have produced | are producing | were produce | present perfect passif + since.
+QQ He ------ for the job last week. | was interviewed | interviewed | has interview | is interview | was interviewed.
+QQ Our website ------ three times this year. | has been updated | has updated | is updating | updated | present perfect passif.
+QQ The agreement ------ by both parties. | must be signed | must sign | must signs | must to be signed | must be signed.

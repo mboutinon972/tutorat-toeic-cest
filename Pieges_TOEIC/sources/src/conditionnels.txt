@@ -1,0 +1,71 @@
+EX if : types 0, 1 et 2 | Choisissez la bonne forme.
+QQ If you heat ice, it ------. (vérité générale) | melts | will melt | would melt | melt | type 0 : présent + présent.
+QQ If it rains tomorrow, we ------ the meeting indoors. | will hold | would hold | hold | held | type 1 : if + présent, will + base.
+QQ If I ------ you, I would accept the offer. | were | am | will be | would be | type 2 : if + prétérit (were pour tous les sujets).
+QQ If she ------ harder, she would pass the exam. | worked | works | will work | would work | type 2 : if + prétérit.
+QQ We ------ the order if you pay today. | will ship | would ship | shipped | ship now | type 1 : will ship.
+QQ If they offered me a promotion, I ------ it. | would take | will take | took | take | type 2 : would + base.
+QQ What ------ you do if you lost your passport? | would | will | did | are | type 2 : would you do.
+QQ If the client ------ , tell him I'm in a meeting. | calls | will call | would call | called | type 1 : if + présent (pas de will).
+QQ If I ------ more time, I would learn Spanish. | had | have | will have | would have | type 2 : had.
+QQ Unless you hurry, you ------ the train. | will miss | would miss | miss | missed | unless + présent, will + base.
+EX type 3 et conditionnels mixtes | Choisissez la bonne forme.
+QQ If I had known, I ------ you. | would have told | would tell | will tell | had told | type 3 : if + past perfect, would have + participe.
+QQ If she ------ the email, she would have replied. | had seen | saw | has seen | would see | if + past perfect.
+QQ If we had left earlier, we ------ the flight. | wouldn't have missed | won't miss | wouldn't miss | didn't miss | type 3 : wouldn't have + participe.
+QQ If they ------ the contract in time, they would have won the project. | had signed | signed | would sign | have signed | past perfect.
+QQ ------ I known about the delay, I would have called. (inversion) | Had | Have | Did | If | Had I known = If I had known.
+QQ If I had studied medicine, I ------ a doctor now. | would be | would have been | will be | had been | mixte : passé irréel, conséquence présente.
+QQ If you ------ the instructions, you wouldn't be in trouble now. | had read | read | would read | have read | mixte : if + past perfect.
+QQ If the firm had hired more staff, it ------ so much overtime last year. | wouldn't have paid | won't pay | wouldn't pay | didn't pay | type 3.
+QQ What would have happened if the machine ------ ? | had broken down | broke down | would break down | breaks down | past perfect après if.
+QQ If he had listened to me, he ------ this mistake. | wouldn't have made | wouldn't make | won't make | hadn't made | type 3.
+EX unless, provided that, as long as, wish, if only | Choisissez la bonne réponse.
+QQ We will start ------ the client arrives late. | unless | if not | provided | although | unless = à moins que (sens négatif).
+QQ You can use my car ------ you drive carefully. | as long as | unless | although | whereas | as long as = à condition que.
+QQ I'll sign the contract ------ the price is reduced. | provided that | unless | even if | despite | provided that = à condition que.
+QQ I wish I ------ more time. (regret présent) | had | have | would have | will have | wish + prétérit.
+QQ If only I ------ the report earlier! (regret passé) | had finished | finished | have finished | would finish | if only + past perfect.
+QQ I wish he ------ so loudly. (agacement) | wouldn't talk | doesn't talk | didn't talked | won't talk | wish + would : agacement.
+QQ ------ it rains, the event will take place outside. | Unless | Provided | As long as | Whether | Unless it rains = if it doesn't rain.
+QQ Even ------ you apologise, he won't forgive you. | if | unless | though | while | even if = même si (hypothèse).
+QQ Suppose the machine ------ , what would we do? | broke down | will break down | would break down | has broken down | suppose + prétérit : hypothèse.
+QQ In case it ------ , take an umbrella. | rains | will rain | would rain | rained | in case + présent = au cas où.
+TEXT Courriel : retard de livraison | P6
+**To:** Mr. Brown   **Subject:** Delivery
+
+Dear Mr. Brown, if the shipment (1) ------ before Friday, we will send you an update. If we (2) ------ a larger warehouse, deliveries would be faster. Had the supplier (3) ------ on time, you would have received your order last week. We will refund you (4) ------ you wish to cancel.
+QQ Blank (1) | doesn't arrive | won't arrive | didn't arrived | wouldn't arrive | type 1 : if + présent.
+QQ Blank (2) | had | have | would have | will have | type 2 : if + prétérit.
+QQ Blank (3) | delivered | deliver | delivering | delivers | Had + sujet + participe passé = if + past perfect.
+QQ Blank (4) | if | unless | although | whereas | if you wish to cancel.
+TEXT Article : un nouveau bureau en question | P7
+**Moving offices: would it be worth it?**
+
+If the company moved to the city centre, staff would reach the office faster, but rents would be much higher. Last year, a rival firm moved to the suburbs. Had it stayed in town, it would have paid twice as much, but it would also have kept more of its clients, the manager said. "If we had known how hard it would be to attract young graduates, we would have chosen another site," he added. Unless the company finds a cheaper option soon, the board will decide to stay where it is.
+QQ What would happen if the company moved to the centre? | Staff would arrive faster but pay more rent | Rents would fall | Staff would arrive later | Clients would leave | would reach faster, rents higher.
+QQ Where did the rival firm move? | To the suburbs | To the city centre | Abroad | To another country | moved to the suburbs.
+QQ What would have happened if the rival had stayed in town? | It would have paid twice as much | It would have paid half | It would have lost clients | It would have closed | would have paid twice as much.
+QQ What does the manager regret? | Not knowing it would be hard to attract graduates | Moving too late | Paying too little | Hiring too many | If we had known… we would have chosen another site.
+QQ What will the board do unless a cheaper option is found? | Stay where it is | Move to the centre | Close the office | Hire new staff | Unless … the board will decide to stay.
+EX Mini-test : conditionnels (20 questions) | Chronométrez-vous : 12 minutes.
+QQ If you ------ now, you will arrive on time. | leave | will leave | would leave | left | type 1.
+QQ If I were rich, I ------ a yacht. | would buy | will buy | bought | buy | type 2.
+QQ If he had called, I ------ him. | would have helped | would help | will help | helped | type 3.
+QQ We ------ the deal unless they lower the price. | won't sign | wouldn't sign | don't sign | haven't signed | unless + présent, will not.
+QQ If the machine ------ again, call the technician. | breaks down | will break down | would break down | broke down | type 1 : if + présent.
+QQ If I ------ more money, I would invest in shares. | had | have | will have | would have | type 2.
+QQ If she hadn't missed the bus, she ------ late. | wouldn't have been | wouldn't be | won't be | hadn't been | type 3.
+QQ ------ you need help, call me. | Should | Would | Did | Had | Should you need = if you need.
+QQ I wish I ------ how to use this software. | knew | know | will know | would know | wish + prétérit.
+QQ If only we ------ the contract last year! | had signed | signed | would sign | have signed | if only + past perfect.
+QQ If water ------ to 100 degrees, it boils. | is heated | will be heated | would heat | heats to | type 0.
+QQ What would you do if you ------ your job? | lost | lose | will lose | would lose | type 2 : prétérit.
+QQ She would have won if she ------ more careful. | had been | was | would be | has been | past perfect.
+QQ Take a coat in case it ------ cold. | gets | will get | would get | got | in case + présent.
+QQ You can leave early provided you ------ your work. | finish | will finish | would finish | finished | provided + présent.
+QQ If I ------ you, I would call him. | were | am | will be | would be | were.
+QQ He wouldn't be so tired if he ------ earlier last night. | had gone to bed | went to bed | goes to bed | would go to bed | conditionnel mixte.
+QQ I wish you ------ me earlier. | had told | told | tell | would tell | wish + past perfect : regret.
+QQ If the delivery ------ late, we will refund you. | is | will be | would be | was to | type 1.
+QQ ------ the weather been better, the event would have been a success. | Had | Have | Did | If | Had + sujet + participe = inversion.
