@@ -1,0 +1,32 @@
+TEXT Courriel : changement de date de livraison | P6
+**To:** Ms. Moore   **Subject:** Change of delivery date
+
+Dear Ms. Moore, we are writing to inform you that your order (1) ------ delayed because of a supplier problem. (2) ------ We expect to deliver by 14 March. (3) ------ , we will offer you a 10 % discount. If you wish to cancel, please (4) ------ us before Friday.
+QQ Blank (1) | has been | have been | is being | will be | has been delayed : present perfect passif, sujet singulier.
+QQ Blank (2) | We sincerely apologise for any inconvenience this may cause. | Our offices are closed on Sundays. | The supplier opened a new factory last year. | You can pay by credit card. | La phrase qui s'insère logiquement après l'annonce d'un retard est l'excuse.
+QQ Blank (3) | In addition | However | Unless | Despite | in addition = en plus.
+QQ Blank (4) | notify | notice | notification | notifying | please + verbe de base : notify.
+TEXT Avis : nouvelle règle de stationnement | P6
+**Notice: parking**
+
+Starting 1 June, all employees (1) ------ a permit to park in the company car park. (2) ------ Permits can be (3) ------ at the reception desk, and they are free of charge. Cars without a permit (4) ------ removed.
+QQ Blank (1) | will need | needed | needing | have been needing | starting 1 June : futur.
+QQ Blank (2) | This new rule aims to reduce traffic around the building. | The cafeteria will serve lunch from noon. | Our company was founded in 1998. | Please bring your lunch. | La phrase explique la raison de la règle.
+QQ Blank (3) | collected | collect | collecting | collection | can be + participe passé.
+QQ Blank (4) | may be | may | maybe | have | may be removed = peuvent être enlevées.
+TEXT Article : un nouveau service de vélos | P6
+**City launches bike-sharing scheme**
+
+The city has launched a new bike-sharing scheme (1) ------ aims to reduce traffic. Users can rent a bike from any of the forty stations and return it (2) ------ any other station. (3) ------ During the first month, more than ten thousand trips were made. Officials say they (4) ------ twenty more stations next year.
+QQ Blank (1) | which | who | what | whose | which pour une chose (scheme).
+QQ Blank (2) | to | in | by | with | return it to any other station.
+QQ Blank (3) | The first thirty minutes of each trip are free. | Cycling is the oldest form of transport. | The mayor was born in 1960. | Traffic lights were installed in 1920. | La phrase donne une information sur le service.
+QQ Blank (4) | will add | adding | added | has added | next year : futur.
+TEXT Note : demandes de congés | P6
+**Memo: annual leave**
+
+Please (1) ------ your annual leave requests by 15 April. Requests (2) ------ after that date may not be approved. (3) ------ Managers will reply within one week. (4) ------ you have any questions, contact HR.
+QQ Blank (1) | submit | submitted | submitting | submission | please + verbe de base.
+QQ Blank (2) | received | receive | receiving | to receive | participe passé : requests received.
+QQ Blank (3) | Staff are advised to plan their holidays carefully. | The cafeteria menu has changed. | The photocopier is out of order. | Parking is limited. | La phrase est cohérente avec le sujet (congés).
+QQ Blank (4) | Should | Would | Did | Have | Should you have any questions = If you have any questions.

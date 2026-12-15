@@ -1,0 +1,15 @@
+TALK Réunion trimestrielle | N=bm_lewis
+N: Good morning, everyone, and welcome to the quarterly staff meeting. Today we will review the results of the last three months. Sales have increased by eight percent, mostly thanks to our new online shop. However, customer complaints about late deliveries have also risen. To address this problem, we will hire two more warehouse workers next month. After the break, Ms. Chen from finance will present next year's budget. Please remember to turn off your phones.
+QQ What is the purpose of the meeting? | To review quarterly results | To introduce a new manager | To open a new shop | To train warehouse staff | review the results of the last three months.
+QQ What caused the increase in sales? | The new online shop | Lower prices | A new advertisement | More shops | thanks to our new online shop.
+QQ What will happen next month? | Two warehouse workers will be hired | The budget will be presented | The shop will close | Deliveries will stop | we will hire two more warehouse workers.
+TALK Message vocal du cabinet médical | N=af_heart
+N: Hello, this is Doctor Patel's office calling for Mr. Brown. Your appointment tomorrow at two p.m. has been moved to three thirty, because the doctor has an emergency. If the new time doesn't suit you, please call us back before five today to reschedule. Also, please bring your insurance card, and arrive ten minutes early to fill in a form. Thank you, and we apologise for the change.
+QQ Why is the speaker calling? | An appointment time has changed | A payment is overdue | A test result is ready | A doctor is retiring | has been moved to three thirty.
+QQ What should Mr. Brown do if the new time doesn't suit him? | Call back before five | Come at two anyway | Send an email | Wait for another call | call us back before five today.
+QQ What must Mr. Brown bring? | His insurance card | A form | A payment | A test result | please bring your insurance card.
+TALK Salon professionnel | N=am_michael | 
+N: Welcome to the Riverside Business Fair. This year's event takes place in Hall B, from nine to six, and entry is free. More than eighty companies will present their products. At eleven, there will be a workshop on starting a small business, and at two, a talk by the mayor. Free parking is available behind the hall, but spaces fill up quickly, so we recommend using the shuttle bus from the central station. Don't forget to collect your free gift at the information desk.
+QQ What event is being described? | A business fair | A concert | A sports match | A job interview | Riverside Business Fair.
+QQ How much does it cost to enter? | Nothing | Ten euros | Free for students only | Twenty euros | entry is free.
+QQ What does the speaker recommend? | Taking the shuttle bus | Parking behind the hall | Arriving after two | Buying tickets online | we recommend using the shuttle bus.

@@ -1,0 +1,32 @@
+CONV Déménagement du bureau | S1=bf_emma,S2=am_adam
+S1: Hi Tom, did you get the email about the office move?
+S2: Yes. We're moving to the fifth floor on the twentieth. But I'm a bit worried about the IT equipment.
+S1: The IT team said they'll transfer all the computers over the weekend. You just need to label your boxes.
+S2: Okay. Do we need to book the lift?
+S1: The building manager has already done it. But parking will be limited that day, so I suggest taking the train.
+S2: Good idea. I'll tell the others.
+QQ What are the speakers discussing? | An office move | A new computer | A train strike | A parking permit | the office move.
+QQ What will the IT team do over the weekend? | Transfer the computers | Book the lift | Label the boxes | Clean the offices | transfer all the computers.
+QQ What does the woman suggest? | Taking the train | Booking a parking space | Working from home | Moving earlier | I suggest taking the train.
+CONV Un appareil défectueux | S1=am_michael,S2=bf_emma
+S1: Hello, I bought this blender last week, but it doesn't work.
+S2: I'm sorry to hear that. Do you have the receipt?
+S1: Yes, here it is.
+S2: Thank you. We can replace it or give you a refund.
+S1: I'd prefer a replacement, but is the same model available?
+S2: Let me check. It's out of stock until Thursday.
+S1: Then I'll come back on Thursday.
+S2: I'll put one aside under your name, so it will be waiting for you.
+QQ What is the man's problem? | His blender doesn't work | He lost his receipt | He paid too much | The shop is closed | the blender doesn't work.
+QQ What does the man prefer? | A replacement | A refund | A discount | A repair | I'd prefer a replacement.
+QQ What will the woman do? | Reserve a blender for him | Order a new model | Call him on Thursday | Refund his money | put one aside under your name.
+CONV Date limite du budget | S1=bf_emma,S2=bm_george
+S1: Have you finished the budget proposal?
+S2: Almost. I'm still waiting for the figures from the marketing department.
+S1: The deadline is tomorrow at noon.
+S2: I know. I'll call them now and ask them to send everything by this evening.
+S1: If they can't, we could use last year's figures and update them later.
+S2: Good idea. I'll prepare that version just in case.
+QQ When is the deadline? | Tomorrow at noon | Tonight | Next week | This afternoon | tomorrow at noon.
+QQ What is the man waiting for? | Figures from marketing | A signature | A phone call from his boss | A new computer | the figures from the marketing department.
+QQ What does the woman suggest if the figures don't arrive? | Using last year's figures | Cancelling the proposal | Asking for more time | Hiring a consultant | use last year's figures.
